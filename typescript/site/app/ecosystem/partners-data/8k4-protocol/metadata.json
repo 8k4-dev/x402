@@ -1,0 +1,7 @@
+{
+  "name": "8k4 Protocol",
+  "description": "8k4 Protocol uses x402 to provide pay-per-query trust scoring and metadata infrastructure for ERC-8004 agents, with USDC on Base support for production API access.",
+  "logoUrl": "/logos/8k4protocol.png",
+  "websiteUrl": "https://8k4protocol.com",
+  "category": "Infrastructure & Tooling"
+}
